@@ -97,18 +97,30 @@ npm install
 ### Development
 
 ```bash
+# Install dependencies
+npm install
+
 # Run backend and frontend together
 npm run dev
 
 # Or run separately
-npm run dev:api
-npm run dev:frontend
+cd apps/api && npm run dev    # Backend on http://localhost:3001
+cd apps/frontend && npm run dev  # Frontend on http://localhost:3000
 ```
+
+### Frontend
+
+The frontend is built with Next.js 16 and Tailwind CSS, featuring:
+- Modern dark theme UI
+- Responsive design
+- Smooth animations and transitions
+- Professional gradient styling
+- All 12 features with polished components
 
 ## Tech Stack
 
-- **Backend**: Node.js + TypeScript (Express/Fastify)
-- **Frontend**: React + TypeScript
+- **Backend**: Node.js + TypeScript (Express)
+- **Frontend**: Next.js 16 + React + TypeScript + Tailwind CSS
 - **Smart Contracts**: Move (Movement Network)
 - **SDK**: TypeScript SDK for Movement Network integration
 
