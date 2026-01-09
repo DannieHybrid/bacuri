@@ -1,0 +1,21 @@
+{
+  "name": "bacuri",
+  "version": "1.0.0",
+  "description": "Transaction Simulation Platform for Movement Network",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "sdk/*"
+  ],
+  "scripts": {
+    "dev:api": "cd apps/api && npm run dev",
+    "dev:frontend": "cd apps/frontend && npm run dev",
+    "dev": "concurrently \"npm run dev:api\" \"npm run dev:frontend\"",
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "typescript": "^5.3.3"
+  }
+}
