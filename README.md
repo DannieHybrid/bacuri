@@ -4,8 +4,6 @@ A comprehensive transaction simulation platform for Movement Network with 12 fea
 
 ## Features
 
-### Core Features (5)
-
 1. **Dry-Run Transaction Execution**
    - Execute Move transactions without committing to chain
    - Shows exactly what will happen before you sign
@@ -30,8 +28,6 @@ A comprehensive transaction simulation platform for Movement Network with 12 fea
    - Heuristic checks for access control violations
    - Detect misuse of drop/mint functions
    - Identify capability leaks and reentrancy patterns
-
-### Add-On Features (7)
 
 6. **Transaction Explainability Layer**
    - Generate plain-English descriptions
